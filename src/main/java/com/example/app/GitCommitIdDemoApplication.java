@@ -27,12 +27,3 @@ class HelloController {
 		return "Hello!";
 	}
 }
-
-@Configuration
-class AppConfig {
-
-	@Bean
-	public RestTemplate restTemplate() {
-		return new RestTemplate();
-	}
-}
